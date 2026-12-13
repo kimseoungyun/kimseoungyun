@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-label="Sungyun Kim — Robotics and machine learning">
+<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#223e50" stroke-width="1"/></pattern></defs>
+<rect width="1000" height="200" rx="14" fill="#0c2030"/><rect x="540" width="450" height="200" fill="url(#grid)"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="46" y="98" font-size="55" font-weight="bold" letter-spacing="-1.7" fill="#f5f9fa">Sungyun Kim</text><text x="49" y="144" font-size="19" letter-spacing="3" fill="#89e5d4">ROBOTICS  /  MACHINE LEARNING</text></g>
+<g fill="none" stroke-linejoin="round"><path d="M577 162H955M629 157V39M629 56H911" stroke="#456577" stroke-dasharray="4 7"/>
+<path d="M601 160V147H659V160M630 146V129L704 48L828 82V108" stroke="#98b8c8" stroke-width="16"/>
+<path d="M630 143V129L704 48L828 82V107" stroke="#142c3b" stroke-width="6"/>
+<g stroke="#97e7d5" stroke-width="4" fill="#0c2030"><circle cx="630" cy="129" r="15"/><circle cx="704" cy="48" r="17"/><circle cx="828" cy="82" r="12"/><path d="M815 132L806 111H850L841 132"/></g>
+<path d="M719 155Q752 106 791 124M851 125Q889 131 913 97" stroke="#f4b572" stroke-width="2.5" stroke-dasharray="5 6"/>
+<rect x="815" y="134" width="26" height="26" rx="3" fill="#f4b572"/><g fill="#97e7d5"><circle cx="630" cy="129" r="4"/><circle cx="704" cy="48" r="5"/><circle cx="828" cy="82" r="3"/></g></g></svg>
